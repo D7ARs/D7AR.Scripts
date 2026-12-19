@@ -11,28 +11,28 @@ local CoreGui = game:GetService("CoreGui")
 local ImageThemes = {
 	{
 		url = "https://files.catbox.moe/aikyoo.jpeg",
-		file = "tvx_bg_1.jpeg",
+		file = "d7ar_bg_1.jpeg",
 		baseColor = Color3.fromRGB(255, 255, 255),
 		movingColor = Color3.fromRGB(0, 0, 0),
 		glossColor = Color3.fromRGB(255, 255, 255)
 	},
 	{
 		url = "https://files.catbox.moe/grdi78.jpeg",
-		file = "tvx_bg_2.jpeg",
+		file = "d7ar_bg_2.jpeg",
 		baseColor = Color3.fromRGB(255, 255, 255),
 		movingColor = Color3.fromRGB(115, 235, 255),
 		glossColor = Color3.fromRGB(170, 248, 255)
 	},
 	{
 		url = "https://files.catbox.moe/wts984.jpeg",
-		file = "tvx_bg_3.jpeg",
+		file = "d7ar_bg_3.jpeg",
 		baseColor = Color3.fromRGB(255, 255, 255),
 		movingColor = Color3.fromRGB(125, 255, 165),
 		glossColor = Color3.fromRGB(185, 255, 205)
 	},
 	{
 		url = "https://files.catbox.moe/yfa3dk.jpeg",
-		file = "tvx_bg_4.jpeg",
+		file = "d7ar_bg_4.jpeg",
 		baseColor = Color3.fromRGB(0, 0, 0),
 		movingColor = Color3.fromRGB(255, 255, 255),
 		glossColor = Color3.fromRGB(55, 55, 55)
@@ -113,16 +113,16 @@ local MusicTracks = {
 		title = "RA7H",
 		bgUrl = "https://files.catbox.moe/zh2jts.jpeg",
 		bgFile = "d7ar_card_ra7h.jpeg",
-		audioUrl = "https://files.catbox.moe/18l35l.mp3",
-		audioFile = "tvx_audio_ra7h.mp3"
+		audioUrl = "https://files.catbox.moe/rv0cbp.mp3",
+		audioFile = "d7ar_audio_ra7h.mp3"
 	},
 	{
 		name = "AROUND",
 		title = "AROUND",
 		bgUrl = "https://files.catbox.moe/o6adsj.jpeg",
 		bgFile = "d7ar_card_around.jpeg",
-		audioUrl = "https://files.catbox.moe/76mqtg.mp3",
-		audioFile = "tvx_audio_around.mp3"
+		audioUrl = "https://files.catbox.moe/lab775.mp3",
+		audioFile = "d7ar_audio_around.mp3"
 	},
 	{
 		name = "YallaYaQalbi",
@@ -130,7 +130,20 @@ local MusicTracks = {
 		bgUrl = "https://files.catbox.moe/4tlfji.jpeg",
 		bgFile = "d7ar_card_yalla.jpeg",
 		audioUrl = "https://files.catbox.moe/24m6pq.mp3",
-		audioFile = "tvx_audio_yalla.mp3"
+		audioFile = "d7ar_audio_yalla.mp3"
+		loopStart = 0,
+		loopEnd = 37
+	},
+    {
+
+		name = "3mry",
+		title = "تطلب مني عمري",
+		bgUrl = "https://files.catbox.moe/97kut3.png",
+		bgFile = "d7ar_card_jeddah.jpeg",
+		audioUrl = "https://files.catbox.moe/yjqsx1.mp3",
+		audioFile = "d7ar_audio_jeddah.mp3"
+		loopStart = 0,
+		loopEnd = 31
 	},
 	{
 		name = "JeddahMorning",
@@ -138,7 +151,7 @@ local MusicTracks = {
 		bgUrl = "https://files.catbox.moe/gwq5vp.jpeg",
 		bgFile = "d7ar_card_jeddah.jpeg",
 		audioUrl = "https://files.catbox.moe/mwkek1.mp3",
-		audioFile = "tvx_audio_jeddah.mp3"
+		audioFile = "d7ar_audio_jeddah.mp3"
 	}
 }
 
