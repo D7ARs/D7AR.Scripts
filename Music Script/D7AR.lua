@@ -130,7 +130,7 @@ local MusicTracks = {
 		bgUrl = "https://files.catbox.moe/4tlfji.jpeg",
 		bgFile = "d7ar_card_yalla.jpeg",
 		audioUrl = "https://files.catbox.moe/24m6pq.mp3",
-		audioFile = "d7ar_audio_yalla.mp3"
+		audioFile = "d7ar_audio_yalla.mp3",
 		loopStart = 0,
 		loopEnd = 37
 	},
@@ -139,9 +139,9 @@ local MusicTracks = {
 		name = "3mry",
 		title = "تطلب مني عمري",
 		bgUrl = "https://files.catbox.moe/97kut3.png",
-		bgFile = "d7ar_card_jeddah.jpeg",
+		bgFile = "d7ar_card_3mry.jpeg",
 		audioUrl = "https://files.catbox.moe/yjqsx1.mp3",
-		audioFile = "d7ar_audio_jeddah.mp3"
+		audioFile = "d7ar_audio_3mry.mp3",
 		loopStart = 0,
 		loopEnd = 31
 	},
@@ -450,21 +450,26 @@ StyleBoxLikeMain(BackButton, 10, 1.8, 1.3, false)
 local BackLabel = CreateSolidWhiteLabel(BackButton, "—>", 13, false)
 BackLabel.Size = UDim2.new(1, -4, 1, -4)
 
-local TracksGrid = Instance.new("Frame")
+local TracksGrid = Instance.new("ScrollingFrame")
 TracksGrid.Name = "TracksGrid"
 TracksGrid.Size = UDim2.new(1, -28, 1, -68)
 TracksGrid.Position = UDim2.new(0.5, 0, 1, -14)
 TracksGrid.AnchorPoint = Vector2.new(0.5, 1)
 TracksGrid.BackgroundTransparency = 1
+TracksGrid.BorderSizePixel = 0
+TracksGrid.ScrollBarThickness = 0
+TracksGrid.ScrollBarImageTransparency = 1
+TracksGrid.AutomaticCanvasSize = Enum.AutomaticSize.Y
+TracksGrid.CanvasSize = UDim2.new(0, 0, 0, 0)
 TracksGrid.ZIndex = 5
 TracksGrid.Parent = MusicPage
 
 local GridLayout = Instance.new("UIGridLayout")
-GridLayout.CellSize = UDim2.new(0.48, 0, 0.46, 0)
-GridLayout.CellPadding = UDim2.new(0.04, 0, 0.08, 0)
+GridLayout.CellSize = UDim2.new(0.48, 0, 0, 102)
+GridLayout.CellPadding = UDim2.new(0.04, 0, 0, 12)
 GridLayout.FillDirection = Enum.FillDirection.Horizontal
 GridLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
-GridLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+GridLayout.VerticalAlignment = Enum.VerticalAlignment.Top
 GridLayout.SortOrder = Enum.SortOrder.LayoutOrder
 GridLayout.Parent = TracksGrid
 
